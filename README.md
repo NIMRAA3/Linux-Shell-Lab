@@ -107,4 +107,4 @@ In this lab, I explored the Linux command line to manage files and directories, 
 ## Conclusion
 
 This lab provided practical experience with essential Linux commands and file system navigation. I learned how to use manual pages, create and manage directories, handle hidden files, redirect outputs, and perform file operations. These skills form the foundation for more advanced Linux and cybersecurity tasks.
-link of file [click here](
+link of file [click here](https://github.com/NIMRAA3/Linux-Shell-Lab/blob/main/linux%20shell%20report%20lab.docx)
